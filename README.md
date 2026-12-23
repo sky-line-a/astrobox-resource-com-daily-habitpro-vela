@@ -1,4 +1,4 @@
-# 环间习惯Pro (`com.daily.habitpro.vela`)
+# 环间习惯Pro (`com.skyline.habitpro`)
 
 AstroBox 社区源资源发布仓库。
 
